@@ -1,6 +1,4 @@
-# SIA Mahasiswa USD — Prototype PHP/MySQL
-
-Aplikasi web prototype responsif yang mengikuti komposisi screenshot Figma yang disertakan: header oranye dengan logo USD, identitas mahasiswa di kanan, sidebar putih berlogo, area konten abu-abu muda, kartu dashboard putih, tabel akademik, kartu mahasiswa, profil, dan halaman login. Dibangun dengan PHP, MySQL/MariaDB, HTML, CSS, JavaScript, dan Bootstrap 5.
+# SIA Mahasiswa USD — Prototype 
 
 ## Menjalankan dengan XAMPP
 1. Jalankan **Apache** dan **MySQL** pada XAMPP.
@@ -26,5 +24,3 @@ Akun demo dibuat untuk demonstrasi lokal. Ganti password dan data pribadi sebelu
 ## Catatan
 Ini adalah prototipe akademik berdasarkan data screenshot SIA MAHASISWA, bukan sistem resmi Universitas Sanata Dharma. Data nilai/tagihan/jadwal adalah data demo yang dapat diedit di database.
 
-## Referensi desain
-Folder `referensi-desain/` berisi screenshot desain Figma yang menjadi acuan, sedangkan `referensi-sia-asli/` berisi screenshot SIA asli yang turut disertakan untuk memasukkan data yang ada di SIA Mahasiswa. Logo yang dipakai pada antarmuka menggunakan logo Universitas Sanata Dharma.
